@@ -1,10 +1,10 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Tereza Bachtíková
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Tereza
 ==========================================================================================================================================
 
 Analytical chemist exploring Python, SQL, and data visualization
 ----------------------------------------------------------------
 
-Analytical chemist (Ing.) transitioning into data analysis and programming (some months). I use Python and SQL to process datasets, automate tasks, and solve analytical problems.
+I'm Analytical chemist (Ing.) transitioning into data analysis and programming (some months). I use Python and SQL to process datasets, automate tasks, and solve analytical problems.
 
 * 🌍  I'm based in Czech Republic
 * ✉️  You can contact me at [terkabachtikova@gmail.com](mailto:terkabachtikova@gmail.com)
