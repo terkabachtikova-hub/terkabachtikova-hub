@@ -6,9 +6,10 @@ Analytical chemist exploring Python, SQL, and data visualization
 
 I'm Analytical chemist (Ing.) transitioning into data analysis and programming (some months). I use Python and SQL to process datasets, automate tasks, and solve analytical problems.
 
+* 🧠  I'm currently learning data analysis, Python libraries, HTML and JavaScript language for art
+* 🧐  I'm interested in chemical data and their analysis, where I can make plots, tests etc. for visuality
 * 🌍  I'm based in Czech Republic
 * ✉️  You can contact me at [terkabachtikova@gmail.com](mailto:terkabachtikova@gmail.com)
-* 🧠  I'm currently learning data analysis, Python libraries, HTML and JavaScript language for art
 
 
 
